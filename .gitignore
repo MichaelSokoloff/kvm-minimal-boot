@@ -1,0 +1,14 @@
+# Build artifacts
+kvm-minimal
+*.o
+*.bin
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime
+/core
